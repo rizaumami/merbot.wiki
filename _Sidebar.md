@@ -1,0 +1,23 @@
+**[Home](https://github.com/rizaumami/merbot/wiki)**  
+**[Installation](https://github.com/rizaumami/merbot/wiki/Installation)**  
+**[Plugins](https://github.com/rizaumami/merbot/wiki/Plugins)**
+* [autoleave.lua](https://github.com/rizaumami/merbot/wiki/Autoleave)  
+* [banhammer.lua](https://github.com/rizaumami/merbot/wiki/Banhammer)  
+* [bin.lua](https://github.com/rizaumami/merbot/wiki/Bin)  
+* [channels.lua](https://github.com/rizaumami/merbot/wiki/Channels)  
+* [google.lua](https://github.com/rizaumami/merbot/wiki/Google)  
+* [greeter.lua](https://github.com/rizaumami/merbot/wiki/Greeter)  
+* [groupmanager.lua](https://github.com/rizaumami/merbot/wiki/Group Manager)  
+* [help.lua](https://github.com/rizaumami/merbot/wiki/Help)  
+* [id.lua](https://github.com/rizaumami/merbot/wiki/Id)  
+* [invite.lua](https://github.com/rizaumami/merbot/wiki/Invite)  
+* [isup.lua](https://github.com/rizaumami/merbot/wiki/Isup)  
+* [join.lua](https://github.com/rizaumami/merbot/wiki/Join)  
+* [logger.lua](https://github.com/rizaumami/merbot/wiki/Logger)  
+* [moderation.lua](https://github.com/rizaumami/merbot/wiki/Moderation)  
+* [plugins.lua](https://github.com/rizaumami/merbot/wiki/Plugin)  
+* [reddit.lua](https://github.com/rizaumami/merbot/wiki/Reddit)  
+* [rss.lua](https://github.com/rizaumami/merbot/wiki/Rss)  
+* [stats.lua](https://github.com/rizaumami/merbot/wiki/Stats)  
+* [version.lua](https://github.com/rizaumami/merbot/wiki/Version)  
+* [wiki.lua](https://github.com/rizaumami/merbot/wiki/Wiki)  
