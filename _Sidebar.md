@@ -1,14 +1,14 @@
 **[Home](https://github.com/rizaumami/merbot/wiki)**  
 **[Installation](https://github.com/rizaumami/merbot/wiki/Installation)**  
 **[Plugins](https://github.com/rizaumami/merbot/wiki/Plugins)**
-* [autoleave.lua](https://github.com/rizaumami/merbot/wiki/Administration)  
+* [administration.lua](https://github.com/rizaumami/merbot/wiki/Administration)  
 * [google.lua](https://github.com/rizaumami/merbot/wiki/Google)  
 * [help.lua](https://github.com/rizaumami/merbot/wiki/Help)  
 * [id.lua](https://github.com/rizaumami/merbot/wiki/Id)  
 * [logger.lua](https://github.com/rizaumami/merbot/wiki/Logger) 
-* [plugins.lua](https://github.com/rizaumami/merbot/wiki/Pattern) 
+* [pattern.lua](https://github.com/rizaumami/merbot/wiki/Pattern) 
 * [plugins.lua](https://github.com/rizaumami/merbot/wiki/Plugin)  
 * [reddit.lua](https://github.com/rizaumami/merbot/wiki/Reddit)  
 * [rss.lua](https://github.com/rizaumami/merbot/wiki/RSS)  
 * [stats.lua](https://github.com/rizaumami/merbot/wiki/Stats)  
-* [wiki.lua](https://github.com/rizaumami/merbot/wiki/Sudo)  
+* [sudo.lua](https://github.com/rizaumami/merbot/wiki/Sudo)  
