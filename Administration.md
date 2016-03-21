@@ -31,16 +31,21 @@ Command | Description
 `!kick <user_id>` | Kick `user_id` from chat group.
 `!kick <@username>` | Kick `@username` from chat group.
 `!kickme` | Kick the poster.
-`!superban` | If type in reply, will ban replied `user` globally.
-`!superban <user_id>/@<username>` | Kick `user_id`/`username` from all chat and kicks it if joins again.
-`!superunban` | If type in reply, will unban `user` globally.
-`!superunban <user_id>/@<username>` | Unban `user_id`/`username` globally.
+`!superban`, `!gban`, `!hammer` | If type in reply, will ban replied `user` globally.
+`!superban <user_id>`, `!gban <user_id>`, `!hammer <user_id>` | Kick `user_id` from all chat and kicks it if joins again.
+`!superban @<username>`, `!gban @<username>`, `!hammer @<username>` | Kick `username` from all chat and kicks it if joins again.
+`!superunban`, `!gunban`, `!unhammer` | If type in reply, will unban `user` globally.
+`!superunban <user_id>`, `!gunban <user_id>`, `!unhammer <user_id>` | Unban `user_id` globally.
+`!superunban @<username>`, `!gunban @<username>`, `!unhammer @<username>` | Unban `username` globally.
+`!superbanlist`, `!gbanlist`, `!hammerlist` | List globally banned users.
 `!whitelist enable` | Enable whitelist mode.
 `!whitelist disable` | Disable whitelist mode.
 `!whitelist chat` | Allow everybody on current chat to use the bot when whitelist mode is enabled.
-`!whitelist delete chat`| Remove chat from whitelist.
-`!whitelist delete user <user_id>` | Remove `user_id` from whitelist.
-`!whitelist user <user_id>` | Allow `user_id` to use the bot when whitelist mode is enabled.
+`!unwhitelist chat`| Remove chat from whitelist.
+`!whitelist <user_id>` | Allow `user_id` to use the bot when whitelist mode is enabled.
+`!unwhitelist <user_id>` | Remove `user_id` from whitelist.
+`!whitelist @<username>` | Allow `username` to use the bot when whitelist mode is enabled.
+`!unwhitelist @<username>` | Remove `username` from whitelist.
 
 ***
 
@@ -65,6 +70,7 @@ Command | Description
 `!welcome group` | Welcome message will shows in group.
 `!welcome pm` | Welcome message will send to new member via PM.
 `!welcome disable` | Disable welcome message.
+`!setwelcome` | Set welcome message.
 
 ***
 
@@ -75,8 +81,8 @@ Manage chat group.
 Command | Description
 --------|-----------------
 `!about` | Read group description.
-`!addgroup` | Add group to moderation list.
-`!gprem` | Remove group from moderation list.
+`!addgroup`, `!gadd` | Add group to moderation list.
+`!remgroup`, `!grem`, `!gremove` | Remove group from moderation list.
 `!group lock bot` | Disallow APIs bots to join chat group.
 `!group unlock bot` | Allow APIs bots to join chat group.
 `!group lock member` | Lock group member.
@@ -86,10 +92,12 @@ Command | Description
 `!group lock photo` | Lock group photo.
 `!group unlock photo` | Unlock group photo.
 `!group settings` | Show group settings.
-`!link set` | Delete current and create (revoke) invite link. 
-`!link get` | Get invite link.
+`!grouplist`, `!groups`, `!glist` | List managed groups.
+`!link set`, `!setlink` | Delete current and create (revoke) invite link. 
+`!link get`, `!getlink` | Get invite link.
+`!link revoke` | Revoke invite link.
 `!mkgroup <group_name>` | Make/create a new group.
-`!remgroup` | Remove group from moderation list.
+`!mksupergroup <group_name>` | Make/create a new supergroup.
 `!rules` | Read group rules.
 `!setabout <description>` | Set group description.
 `!setname <new_name>` | Set group name.
