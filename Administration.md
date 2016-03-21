@@ -2,7 +2,7 @@
 
 Kicking ourself (bot) from unmanaged groups.
 
-When someone invited this bot into a group, the bot then will check if the group is in its moderations (listed in `moderation.json`). If not, the bot will exit immediately by kicking itself out of that group.
+When someone invited this bot into a group, the bot then will check if the group is in its moderations (listed in `config.lua`). If not, the bot will exit immediately by kicking itself out of that group.
 
 Command | Description
 --------|-----------------
