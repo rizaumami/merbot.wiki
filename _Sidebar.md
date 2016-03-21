@@ -1,6 +1,6 @@
 **[Home](https://github.com/rizaumami/merbot/wiki)**  
 **[Installation](https://github.com/rizaumami/merbot/wiki/Installation)**  
-**[Plugins](https://github.com/rizaumami/merbot/wiki/Plugins)**
+**Plugins:**
 * [administration.lua](https://github.com/rizaumami/merbot/wiki/Administration)  
 * [google.lua](https://github.com/rizaumami/merbot/wiki/Google)  
 * [help.lua](https://github.com/rizaumami/merbot/wiki/Help)  
