@@ -70,7 +70,7 @@ cd $HOME
 git clone https://github.com/rizaumami/merbot.git
 cd merbot
 ./merbot install
-./merbot # Will ask you for a phone number & confirmation code.
+./merbot # Will ask you for bot API key and username, phone number & confirmation code.
 ```
 
 ### One command
