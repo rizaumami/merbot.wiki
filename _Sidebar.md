@@ -5,6 +5,7 @@
 * [google.lua](https://github.com/rizaumami/merbot/wiki/Google)  
 * [help.lua](https://github.com/rizaumami/merbot/wiki/Help)  
 * [id.lua](https://github.com/rizaumami/merbot/wiki/Id)  
+* [kaskus.lua](https://github.com/rizaumami/merbot/wiki/Kaskus)
 * [logger.lua](https://github.com/rizaumami/merbot/wiki/Logger) 
 * [pattern.lua](https://github.com/rizaumami/merbot/wiki/Pattern) 
 * [plugins.lua](https://github.com/rizaumami/merbot/wiki/Plugin)  
