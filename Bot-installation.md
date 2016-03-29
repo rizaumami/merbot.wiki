@@ -1,0 +1,66 @@
+## B.1. Dependencies
+(from [vysheng/tg/README.md: Linux and BSDs](https://github.com/vysheng/tg/blob/master/README.md#linux-and-bsds))
+#### Debian
+```bash
+sudo apt-get update
+sudo apt-get upgrade
+sudo apt-get install libreadline-dev libconfig-dev libssl-dev lua5.2 liblua5.2-dev libevent-dev libjansson-dev libpython-dev make unzip git redis-server g++
+```
+
+#### Ubuntu
+```bash
+sudo apt-get update
+sudo apt-get upgrade
+sudo apt-get install libreadline-dev libconfig-dev libssl-dev lua5.2 liblua5.2-dev libevent-dev make unzip git redis-server g++ libjansson-dev libpython-dev expat libexpat1-dev
+```
+
+#### Gentoo
+```bash
+sudo emerge -av sys-libs/readline dev-libs/libconfig dev-libs/openssl dev-lang/lua dev-libs/libevent dev-libs/jansson
+```
+#### Fedora
+```bash
+sudo yum install lua-devel openssl-devel libconfig-devel readline-devel libevent-devel libjansson-devel git redis gcc make unzip gcc-c++ expat-devel
+```
+#### FreeBSD
+```bash
+pkg install libconfig libexecinfo lua52
+```
+#### OpenBSD
+```bash
+pkg_add libconfig libexecinfo lua
+```
+#### Mac OS X
+Check out [vysheng/tg/README.md: Mac OS X](https://github.com/vysheng/tg/blob/master/README.md#mac-os-x)
+### Required packages
+If you use a different package manager than the ones above, the following is a list of required packages:
+```
+libreadline-dev (readline)
+libconfig-dev (libconfig)
+libssl-dev (openssl)
+lua5.2
+liblua5.2-dev (liblua)
+libevent-dev
+libjansson-dev (libjansson)
+libpython-dev
+make
+unzip
+git
+redis-server (redis)
+g++
+```
+## B.2. Bot installation
+```bash
+cd $HOME
+git clone https://github.com/rizaumami/merbot.git
+cd merbot
+./merbot install
+./merbot # Will ask you for bot API key and username, phone number & confirmation code.
+```
+
+### One command
+To install everything on this page (except new user) in one command on debian-based distros, use: (useful for VPS deployment)
+```bash
+sudo apt-get update; sudo apt-get upgrade -y --force-yes; sudo apt-get dist-upgrade -y --force-yes; sudo apt-get install libreadline-dev libconfig-dev libssl-dev lua5.2 liblua5.2-dev libevent-dev libjansson* libpython-dev make unzip git redis-server g++ -y --force-yes && git clone https://github.com/rizaumami/merbot.git && cd merbot && ./merbot install && ./merbot
+```
+After running that command, leave the VPS for a few minutes (depends on the speed of the VPS) to download and compile everything and when you come back you should just have to enter your phone number.
