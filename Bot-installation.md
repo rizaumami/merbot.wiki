@@ -49,7 +49,7 @@ git
 redis-server (redis)
 g++
 ```
-### ## Bot installation
+### Bot installation
 ```bash
 cd $HOME
 git clone https://github.com/rizaumami/merbot.git
