@@ -1,8 +1,8 @@
 **[Home](https://github.com/rizaumami/merbot/wiki)**  
 **Installation:**  
-* [Setup a user](https://github.com/rizaumami/merbot/wiki/Administration)  
-* [Bot installations](https://github.com/rizaumami/merbot/wiki/Administration)  
-* [Run bot as daemon](https://github.com/rizaumami/merbot/wiki/Administration) 
+* [Setup user](https://github.com/rizaumami/merbot/wiki/Setup-user)  
+* [Bot installations](https://github.com/rizaumami/merbot/wiki/Bot-installation)  
+* [Run bot as daemon](https://github.com/rizaumami/merbot/wiki/Run-bot-as-daemon) 
  
 **[Rank system](https://github.com/rizaumami/merbot/wiki/Rank-system)**  
 **Plugins:**
