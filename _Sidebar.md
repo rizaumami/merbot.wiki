@@ -1,5 +1,6 @@
 **[Home](https://github.com/rizaumami/merbot/wiki)**  
 **[Installation](https://github.com/rizaumami/merbot/wiki/Installation)**  
+**[Rank system](https://github.com/rizaumami/merbot/wiki/Rank-system)**  
 **Plugins:**
 * [administration.lua](https://github.com/rizaumami/merbot/wiki/Administration)  
 * [google.lua](https://github.com/rizaumami/merbot/wiki/Google)  
