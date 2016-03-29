@@ -1,4 +1,4 @@
-## B.1. Dependencies
+### Dependencies
 (from [vysheng/tg/README.md: Linux and BSDs](https://github.com/vysheng/tg/blob/master/README.md#linux-and-bsds))
 #### Debian
 ```bash
@@ -49,7 +49,7 @@ git
 redis-server (redis)
 g++
 ```
-## B.2. Bot installation
+### ## Bot installation
 ```bash
 cd $HOME
 git clone https://github.com/rizaumami/merbot.git
