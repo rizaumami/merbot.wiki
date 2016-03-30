@@ -57,6 +57,7 @@ cd merbot
 ./merbot install
 ./merbot # Will ask you for bot API key and username, phone number & confirmation code.
 ```
+[![asciicast](https://asciinema.org/a/25lh0g5v8k88vwrls648y2xj0.png)](https://asciinema.org/a/25lh0g5v8k88vwrls648y2xj0)
 
 ### One command
 To install everything on this page (except new user) in one command on debian-based distros, use: (useful for VPS deployment)
