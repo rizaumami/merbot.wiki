@@ -1,5 +1,7 @@
-### Dependencies
-(from [vysheng/tg/README.md: Linux and BSDs](https://github.com/vysheng/tg/blob/master/README.md#linux-and-bsds))
+## Dependencies
+Merbot is [telegram-cli](https://github.com/vysheng/tg) based bot. Before installing merbot, we need to satisfied telegram-cli dependencies.  
+The following is how to install the telegram-cli dependencies as stated on [vysheng/tg/README.md: Linux and BSDs](https://github.com/vysheng/tg/blob/master/README.md#linux-and-bsds)
+
 #### Debian
 ```bash
 sudo apt-get update
@@ -32,7 +34,8 @@ pkg_add libconfig libexecinfo lua
 ```
 #### Mac OS X
 Check out [vysheng/tg/README.md: Mac OS X](https://github.com/vysheng/tg/blob/master/README.md#mac-os-x)
-### Required packages
+
+## Required packages
 If you use a different package manager than the ones above, the following is a list of required packages:
 ```
 libreadline-dev (readline)
@@ -49,7 +52,8 @@ git
 redis-server (redis)
 g++
 ```
-### Bot installation
+
+## Bot installation
 ```bash
 cd $HOME
 git clone https://github.com/rizaumami/merbot.git
@@ -59,7 +63,7 @@ cd merbot
 ```
 [![asciicast](https://asciinema.org/a/40719.png)](https://asciinema.org/a/40719)
 
-### One command
+#### One command
 To install everything on this page (except new user) in one command on debian-based distros, use: (useful for VPS deployment)
 ```bash
 sudo apt-get update; sudo apt-get upgrade -y --force-yes; sudo apt-get dist-upgrade -y --force-yes; sudo apt-get install libreadline-dev libconfig-dev libssl-dev lua5.2 liblua5.2-dev libevent-dev libjansson* libpython-dev make unzip git redis-server g++ -y --force-yes && git clone https://github.com/rizaumami/merbot.git && cd merbot && ./merbot install && ./merbot
