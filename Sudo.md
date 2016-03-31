@@ -27,8 +27,9 @@ Command | Description
 
 #### Bot API
 
-Message formatting only enabled for bot API. Merbot uses bot API to send pretty message.
-Input the companion bot API key (token).
+Message formatting only enabled for bot API. Merbot uses bot API to send pretty message.  
+When first deploying `merbot`, the installation wizard will asking for bot API token.  
+If need to change the token, use following command:
 
 Command | Description
 --------|-----------------
