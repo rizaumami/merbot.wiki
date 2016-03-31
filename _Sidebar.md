@@ -1,6 +1,7 @@
 **[Home](https://github.com/rizaumami/merbot/wiki)**  
 **Installation:**  
 * [Setup user](https://github.com/rizaumami/merbot/wiki/Setup-user)  
+* [Get a bot API](https://github.com/rizaumami/merbot/wiki/Get-a-bot-API)  
 * [Bot installations](https://github.com/rizaumami/merbot/wiki/Bot-installation)  
 * [Run bot as daemon](https://github.com/rizaumami/merbot/wiki/Run-bot-as-daemon) 
  
