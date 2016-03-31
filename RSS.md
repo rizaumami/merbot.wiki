@@ -1,6 +1,7 @@
 Manage User/Chat RSS subscriptions.  
 
-If you are in a chat group, the RSS subscriptions will be of that chat. If you are in an one-to-one talk with the bot, the RSS subscriptions will be yours.
+If you are in a chat group, the RSS subscriptions will be of that chat.  
+If you are in an one-to-one talk with the bot, the RSS subscriptions will be yours.
 
 Command | Description
 --------|-----------------
