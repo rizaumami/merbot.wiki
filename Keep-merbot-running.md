@@ -1,4 +1,10 @@
-### Upstart
+## Run merbot in background
+
+#### tmux
+-- TODO
+## Run merbot as a daemon
+
+#### upstart
 
 If you use Ubuntu (based), which is use `upstart` as an event-based init daemon, you can create an `upstart` script to manage `merbot` as a daemon.
 
