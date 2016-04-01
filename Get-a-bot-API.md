@@ -3,12 +3,12 @@ A kind of simple but also complicated way so `merbot` could send pretty message 
 
 Before proceed to deploy `merbot`, please keep a bot api key handy. If not yet have it, please register a bot account to [@botfather](https://telegram.me/botfather).
 
-## Get a bot API 
-_Following steps partly taken from [telebot's](https://github.com/yukuku/telebot) readme_.
+#### Get a bot API 
 
 1. Message [@botfather](https://telegram.me/botfather) with the following text: `/newbot`  
    If you don't know how to message by username, click the search field on your Telegram app and type `@botfather`, you should be able to initiate a conversation.  
-Be careful not to send it to the wrong contact, because some users has similar usernames to `botfather`.
+Be careful not to send it to the wrong contact, because some users has similar usernames to `botfather`.  
+If you're using [Telegram Desktop](https://desktop.telegram.org/) or [Telegram Web](https://zhukov.github.io/webogram), just click [@botfather](https://telegram.me/botfather) words in this page.
 
 2. [@botfather](https://telegram.me/botfather) replies with:
   > Alright, a new bot. How are we going to call it? Please choose a name for your bot.
@@ -18,8 +18,7 @@ Be careful not to send it to the wrong contact, because some users has similar u
 4. [@botfather](https://telegram.me/botfather) replies with:
   > Good. Now let's choose a username for your bot. It must end in \`bot\`. Like this, for example: TetrisBot or tetris_bot.
 
-5. Type whatever username you want for your bot, minimum 5 characters, and must end with `bot`.  
-For example: `i_am_merbot` 
+5. Type whatever username you want for your bot, minimum 5 characters, and must end with `bot`. For example: `i_am_merbot` 
 
 6. [@botfather](https://telegram.me/botfather) replies with:
 
