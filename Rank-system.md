@@ -3,7 +3,7 @@ Higher rank inherits the privileges of the lower.
 
 #### sudo
 `sudo` user is the highest rank and have all privileges. It's inherits the privileges of `admin`, `owner` and `mod`.  
-Initiallly, sudo is the bot account. But we can add sudo users later using `visudo` command.
+Initiallly, `sudo` is the bot account. But we can add `sudo` users later using `visudo` command.
 
 `sudo` privileges:
 * set the bot to autoleave
