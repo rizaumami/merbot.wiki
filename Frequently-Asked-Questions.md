@@ -19,5 +19,6 @@ This bot API sometimes failed to sent messages because:
 
 `merbot` uses [redis](http://redis.io/) as a simple database to store ban, flood control, kick control, etc..  
 
-`Can't Connect With Redis install/configure it!` means that the bot unable to connect to redis server. Make sure you've installed it, if you didn't, just do: `sudo apt install redis-server`.  
-If `redis-server` is already installed, then the problem is caused by its not started yet. Start the redis server by doing `sudo service redis-server start`.
+`Can't Connect With Redis install/configure it!` means that the bot unable to connect to redis server.  
+Make sure you've installed it, if you didn't, just do: `sudo apt install redis-server`.  
+If `redis-server` is already installed, then the problem caused by its service is not started yet. Start the redis server by doing `sudo service redis-server start`.
