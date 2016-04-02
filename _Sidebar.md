@@ -19,3 +19,5 @@
 * [rss.lua](https://github.com/rizaumami/merbot/wiki/RSS)  
 * [stats.lua](https://github.com/rizaumami/merbot/wiki/Stats)  
 * [sudo.lua](https://github.com/rizaumami/merbot/wiki/Sudo)  
+
+**[Frequently Asked Questions](https://github.com/rizaumami/merbot/wiki/Frequently-Asked-Questions)**
