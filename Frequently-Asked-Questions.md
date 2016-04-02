@@ -1,4 +1,7 @@
-**Error 400**  
+1. [Error 400](#error-400)
+1. [Can't Connect With Redis install/configure it!](#cant-connect-with-redis-installconfigure-it)
+
+#### Error 400
 > hi...when I send !id in chat or pv get this error :  
 ```
 Error 400.  
@@ -13,9 +16,7 @@ This bot API sometimes failed to sent messages because:
 - the bot API is not in same group with the requester
 - requester didn't initiate a communication with the bot API.
 
-***
-
-**Can't Connect With Redis install/configure it!**
+#### Can't Connect With Redis install/configure it!
 
 `merbot` uses [redis](http://redis.io/) as a simple database to store ban, flood control, kick control, etc..  
 
