@@ -1,6 +1,8 @@
 1. [Error 400](#error-400)
 1. [Can't Connect With Redis install/configure it!](#cant-connect-with-redis-installconfigure-it)
 
+***
+
 #### Error 400
 > hi...when I send !id in chat or pv get this error :  
 ```
@@ -15,6 +17,8 @@ This bot API sometimes failed to sent messages because:
 - the message contain non-ascii string
 - the bot API is not in same group with the requester
 - requester didn't initiate a communication with the bot API.
+
+***
 
 #### Can't Connect With Redis install/configure it!
 
