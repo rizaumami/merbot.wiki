@@ -21,7 +21,7 @@ If you're using [Telegram Desktop](https://desktop.telegram.org/) or [Telegram W
 4. [@botfather](https://telegram.me/botfather) replies with:
   > Good. Now let's choose a username for your bot. It must end in \`bot\`. Like this, for example: TetrisBot or tetris_bot.
 
-5. Type whatever username you want for your bot, minimum 5 characters, and must end with `bot`. For example: `i_am_merbot` 
+5. Type whatever username you want for your bot. Bot username must adhere to the following rules: (1) at least five characters long, (2) only contain letters, digits and underscores, and (3) must end with `bot`. For example: `i_am_merbot` 
 
 6. [@botfather](https://telegram.me/botfather) replies with:
 
