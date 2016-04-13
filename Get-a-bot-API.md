@@ -34,4 +34,5 @@ If you're using [Telegram Desktop](https://desktop.telegram.org/) or [Telegram W
 
   ![conversation with botfather](https://raw.githubusercontent.com/rizaumami/merbot/gh-pages/img/register-bot-api/5.png)
     
-7. Note down the 'token' mentioned above.
+7. Note down the 'token' mentioned above and **keep this key secret!**.  
+Everyone with your API key can take full control of your bot. You can always revoke your bot token, but it's not fun.
