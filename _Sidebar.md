@@ -9,9 +9,9 @@
 **Plugins:**  
 * [9gag.lua](https://github.com/rizaumami/merbot/wiki/9gag)  
 * [administration.lua](https://github.com/rizaumami/merbot/wiki/Administration)  
-* [Calculator.lua](https://github.com/rizaumami/merbot/wiki/Calculator)  
-* [Currency.lua](https://github.com/rizaumami/merbot/wiki/Currency)  
-* [Forecast.lua](https://github.com/rizaumami/merbot/wiki/Forecast)  
+* [calculator.lua](https://github.com/rizaumami/merbot/wiki/Calculator)  
+* [currency.lua](https://github.com/rizaumami/merbot/wiki/Currency)  
+* [forecast.lua](https://github.com/rizaumami/merbot/wiki/Forecast)  
 * [gmaps.lua](https://github.com/rizaumami/merbot/wiki/Google-Maps)  
 * [google.lua](https://github.com/rizaumami/merbot/wiki/Google)  
 * [hackernews.lua](https://github.com/rizaumami/merbot/wiki/Hacker-News)  
