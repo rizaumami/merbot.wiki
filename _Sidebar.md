@@ -4,6 +4,7 @@
 * [Get a bot API](https://github.com/rizaumami/merbot/wiki/Get-a-bot-API)  
 * [Bot installations](https://github.com/rizaumami/merbot/wiki/Bot-installation)  
 * [Keep merbot running](https://github.com/rizaumami/merbot/wiki/Keep-merbot-running)  
+
 **[Rank system](https://github.com/rizaumami/merbot/wiki/Rank-system)**  
 **Plugins:**  
 * [9gag.lua](https://github.com/rizaumami/merbot/wiki/9gag)  
@@ -32,4 +33,5 @@
 * [webshot.lua](https://github.com/rizaumami/merbot/wiki/Webshot)  
 * [whois.lua](https://github.com/rizaumami/merbot/wiki/Whois)  
 * [xkcd.lua](https://github.com/rizaumami/merbot/wiki/xkcd)  
+
 **[Frequently Asked Questions](https://github.com/rizaumami/merbot/wiki/Frequently-Asked-Questions)**
