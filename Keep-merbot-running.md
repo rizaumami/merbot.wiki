@@ -58,7 +58,7 @@ Here 's how to set passwordless `merbot`'s `upstart`:
 1. Type `whoami` to find out your username. For example: `iza`
 1. Type `sudo visudo` to edit `sudoers` file
 1. Append these lines at the end of `sudoers` file:  
-<pre>iza ALL= NOPASSWD: /sbin/start merbot, /sbin/stop merbot, /sbin/restart merbot</pre>
+<pre>iza ALL= NOPASSWD: /sbin/start merbot, /sbin/stop merbot, /sbin/restart merbot, /sbin/status merbot</pre>
 1. Save the changes (by `CTRL+O` if `nano` is the editor).
 
 Now, we can `sudo start|stop|status|restart merbot` withouth asked for password.
