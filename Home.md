@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/wiki/rizaumami/merbot/_images/merbot.png" width="512">
+<img src="https://raw.githubusercontent.com/wiki/rizaumami/merbot/_images/merbot.png" width="512" alt="Merbot illustration">
 
 Welcome to the `merbot` wiki!
 
