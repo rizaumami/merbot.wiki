@@ -7,3 +7,8 @@ Command | Description
 `!bing`, `!b` | When typed in reply, will safe searches Bing and send results. The query is the text in the replied message.
 `!bingnsfw [query]`, `!bnsfw [query]` | Searches Bing and send results (include NSFW).
 `!bingnsfw [query]`, `!bnsfw [query]` | When typed in reply, will searches Bing and send results (include NSFW). The query is the text in the replied message.
+
+
+***
+
+_Bing plugin need Bing Search API from Microsoft. Get it from [https://datamarket.azure.com/dataset/bing/search](https://datamarket.azure.com/dataset/bing/search) then add the key by manually editing `config.lua` or by issuing `!setapi bing [bing_api_key]`_
