@@ -1,4 +1,4 @@
-Returns results from Bing safe search.  
+Returns results from [Bing](https://en.wikipedia.org/wiki/Bing) safe search.  
 5 results if in chat group and 8 results if by private message.
 
 Command | Description
@@ -11,5 +11,5 @@ Command | Description
 
 ***
 
-_Bing plugin need Bing Search API from Microsoft.  
+_Bing plugin need [Bing Search API](https://datamarket.azure.com/dataset/bing/search) from [Microsoft](https://en.wikipedia.org/wiki/Microsoft).  
 Get it from [https://datamarket.azure.com/dataset/bing/search](https://datamarket.azure.com/dataset/bing/search) then add the key by manually editing `config.lua` or by issuing `!setapi bing [bing_api_key]` command._
