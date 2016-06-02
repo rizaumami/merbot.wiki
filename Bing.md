@@ -11,4 +11,5 @@ Command | Description
 
 ***
 
-_Bing plugin need Bing Search API from Microsoft. Get it from [https://datamarket.azure.com/dataset/bing/search](https://datamarket.azure.com/dataset/bing/search) then add the key by manually editing `config.lua` or by issuing `!setapi bing [bing_api_key]`_
+_Bing plugin need Bing Search API from Microsoft.  
+Get it from [https://datamarket.azure.com/dataset/bing/search](https://datamarket.azure.com/dataset/bing/search) then add the key by manually editing `config.lua` or by issuing `!setapi bing [bing_api_key]` command._
