@@ -70,11 +70,15 @@ sudo apt-get update; sudo apt-get upgrade -y --force-yes; sudo apt-get dist-upgr
 ```
 After running that command, leave the VPS for a few minutes (depends on the speed of the VPS) to download and compile everything and when you come back you should just have to enter your phone number and bot API key and username.
 
-#### Pre-compiled package
+## Pre-compiled package
 Starting from `v0.3`, merbot also provide a pre-compiled package so you don't have to compile it manually. Just download the pre-compiled package, extract then start to using it.
 
 - install [dependencies](https://github.com/rizaumami/merbot/wiki/Bot-installation#dependencies) as usual
-- download the latest release, i.e https://github.com/rizaumami/merbot/releases/download/v0.3/merbot_0.3_amd64.tar.gz
-- extract the pre-compiled package using following command; `tar xf merbot_0.3_amd64.tar.gz`
-- enter extracted merbot folder; `cd merbot`
-- start merbot; `./merbot`
+- download the latest release, i.e;  
+https://github.com/rizaumami/merbot/releases/download/v0.3/merbot_0.3_amd64.tar.gz
+- extract the pre-compiled package using following command;  
+`tar xf merbot_0.3_amd64.tar.gz`
+- enter extracted merbot folder;  
+`cd merbot`
+- start merbot;  
+`./merbot`
