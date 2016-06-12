@@ -74,8 +74,8 @@ After running that command, leave the VPS for a few minutes (depends on the spee
 Starting from `v0.3`, merbot also provide a pre-compiled package so you don't have to compile it manually. Just download the pre-compiled package, extract then start to using it.
 
 - install [dependencies](https://github.com/rizaumami/merbot/wiki/Bot-installation#dependencies) as usual
-- download the latest release, i.e;  
-https://github.com/rizaumami/merbot/releases/download/v0.3/merbot_0.3_amd64.tar.gz
+- download the latest release, i.e `v0.3`;  
+`wget https://github.com/rizaumami/merbot/releases/download/v0.3/merbot_0.3_amd64.tar.gz`
 - extract the pre-compiled package using following command;  
 `tar xf merbot_0.3_amd64.tar.gz`
 - enter extracted merbot folder;  
