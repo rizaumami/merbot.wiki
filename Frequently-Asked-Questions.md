@@ -1,5 +1,6 @@
 1. [Error 400](#error-400)
 1. [Can't Connect With Redis install/configure it!](#cant-connect-with-redis-installconfigure-it)
+1. [I have read the wiki, but ... I still confused ...](#i-have-read-the-wiki-but--i-still-confused-)
 
 ***
 
