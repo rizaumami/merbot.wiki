@@ -31,8 +31,7 @@ If `redis-server` is already installed, then the problem caused by its service i
 
 ***
 
-#### I have read the wiki, but ... I still confused ...
+#### Where is merbot discussion group?
 
-Yeah, my english is not that good, and writing a good documentation is hard.  
-I prefer you to raise a github issue for your trouble with `merbot`. But, if that's not your 'thing', then please head to [`merbot`s development group](https://telegram.me/joinchat/AfB26wGZCneNyiS2qrYBxQ) and ask your question there.  
-But, I wont guarantee that I have the answer ...
+I prefer you to raise a github issue if you've encountered a problem with `merbot`.  
+But, if that's not your 'thing', then please head to [`merbot`s development group](https://telegram.me/joinchat/AfB26wGZCneNyiS2qrYBxQ) to ask your question there.
