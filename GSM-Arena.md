@@ -7,5 +7,5 @@ Command | Description
 
 If this plugin unable to found or print the correct phone, please change the `phone_name` query.  
 Example:   
-   `!gsm xiaomi redmi 3 pro` yield a wrong result. And,   
-   `!gsm xiaomi redmi_3 pro` print the correct one.
+   `!gsm xiaomi mipad 2` yield a wrong result. And,   
+   `!gsm xiaomi mi pad 2` print the correct one.
