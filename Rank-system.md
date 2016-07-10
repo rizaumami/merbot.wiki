@@ -1,4 +1,4 @@
-Merbot's administration uses rank system that differentiate privileges for each of rank.  
+Merbots administration uses rank system that differentiate privileges for each of rank.  
 Higher rank inherits the privileges of the lower.
 
 #### sudo
@@ -48,7 +48,7 @@ Initiallly, `sudo` is the bot account. But we can add `sudo` users later using `
 
 #### user  
 `user` is default user.  
-It's have no priveleges but can still issuing administrations commands; i.e print group's invite link, rules and descriptions.
+It's have no priveleges but can still issuing administrations commands; i.e print groups invite link, rules and descriptions.
 
 ***
 
