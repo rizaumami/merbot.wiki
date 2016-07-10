@@ -52,8 +52,8 @@ And then, now you can:
 
 **Run upstart without a password**
 
-It's tiresome to type a password everytime we're start/stop/restart/status `merbot`. It is good practices to passworded sudo, but we know `merbot` do no harm. So, it would be better if we can issue `merbot`'s specific `upstart` commands without a password.  
-Here 's how to set passwordless `merbot`'s `upstart`:
+It's tiresome to type a password everytime we're start/stop/restart/status `merbot`. It is good practices to passworded sudo, but we know `merbot` do no harm. So, it would be better if we can issue `merbot`s specific `upstart` commands without a password.  
+Here 's how to set passwordless `merbot`s `upstart`:
 
 1. Type `whoami` to find out your username. For example: `iza`
 1. Type `sudo visudo` to edit `sudoers` file
