@@ -9,7 +9,12 @@ Command | Description
 `!translate [lang]` | By reply. Translate replied message to `lang`. `lang` is [ISO 639-1 language code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes).
 `!translate [source_lang],[target_lang]` | By reply. Translate replied message from `source_lang` to `target_lang`. `source_lang` and `target_lang` are [ISO 639-1 language code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes).
 
-_Set bot language by issuing `!setlang [lang]`. Where `lang` is two letter [ISO 639-1 language code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)._
+_Set bot language by issuing `!setlang [lang]`. Where `lang` is two letter [ISO 639-1 language code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)._  
+
+**Example**:  
+- `!trans en,id cool`
+- `!trans en keren`
+- `!trans amazing`
 
 ***
 
