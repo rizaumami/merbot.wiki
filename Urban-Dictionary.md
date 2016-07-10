@@ -6,4 +6,14 @@ Command | Description
 --------|-----------------
 `!urbandictionary [query]` | Returns a [`query`] definition from [urbandictionary.com](http://urbandictionary.com/).
 `!urban [query]` | Returns a [`query`] definition from [urbandictionary.com](http://urbandictionary.com/).
-`!ud [query]` | Returns a [`query`] definition from [urbandictionary.com](http://urbandictionary.com/).
+`!ud [query]` | Returns a [`query`] definition from [urbandictionary.com](http://urbandictionary.com/).  
+
+If commands posted as a reply, `[query]` is the replied text message.  
+
+**Example**:  
+- `!ud fam`  
+- `!urban bro`  
+- `!urbandictionary yolo`
+
+
+
