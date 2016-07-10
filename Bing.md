@@ -8,6 +8,8 @@ Command | Description
 `!bingnsfw [query]`, `!bnsfw [query]` | Searches Bing and send results (include NSFW).
 `!bingnsfw [query]`, `!bnsfw [query]` | When typed in reply, will searches Bing and send results (include NSFW). The query is the text in the replied message.
 
+**Example**:  
+`!b merbot telegram bot`
 
 ***
 
