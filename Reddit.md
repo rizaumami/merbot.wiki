@@ -7,3 +7,7 @@ Command | Description
 `!reddit [query]`, `!r [query]`  | Search subreddit.
 `!redditnsfw r/[query]`, `!rnsfw r/[query]`  | Subreddit (include NSFW).
 `!redditnsfw [query]`, `!rnsfw [query]`  | Search subreddit (include NSFW).
+
+**Example**:  
+- `!r r/telegrambots`
+- `!reddit linux`
