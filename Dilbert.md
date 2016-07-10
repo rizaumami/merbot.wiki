@@ -7,3 +7,6 @@ Command | Description
 --------|-----------------
 `!dilbert` | Returns todays Dilbert comic
 `!dilbert [YYYY-MM-DD]` | Returns Dilbert comic for `YYYY-MM-DD`
+
+**Example**:  
+`!dilbert 2016-10-01`
