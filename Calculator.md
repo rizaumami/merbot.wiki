@@ -5,3 +5,6 @@ Calculate math expressions with mathjs API.
 Command | Description
 --------|-----------------
 `!calc [expression]` | Evaluates the expression and sends the result.
+
+**Example**:  
+`!calc 2016-1945`
