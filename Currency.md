@@ -1,4 +1,4 @@
-Returns (Google Finance) exchange rates for various currencies.
+Returns ([Google Finance](https://www.google.com/finance)) exchange rates for various currencies.
 
 Command | Description
 --------|-----------------
