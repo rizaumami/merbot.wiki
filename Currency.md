@@ -6,5 +6,5 @@ Command | Description
 
 `[code]` and `[to]` is in form of [three-letter country codes defined in ISO 3166-1](https://en.wikipedia.org/wiki/ISO_3166-1).
 
-Example:  
+**Example**:  
 `!cash 5 USD to EUR`
