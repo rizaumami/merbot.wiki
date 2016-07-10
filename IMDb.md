@@ -5,3 +5,6 @@ The Internet Movie Database (abbreviated IMDb) is an online database of informat
 Command | Description
 --------|-----------------
 `!imdb [movie]` | Will return imdb entry for [`movie`]
+
+**Example**:  
+`!imdb ada apa dengan cinta`
