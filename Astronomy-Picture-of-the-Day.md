@@ -9,7 +9,10 @@ Command | Description
 `!apodhd [date]` | Returns the Astronomy Picture of the Day for the `date` in High Definition.
 `!apodtext [date]` | Returns the explanation of the Astronomy Picture of the Day for the `date`.
 
-`date` must be in `YYYY-MM-DD` format.
+`date` must be in `YYYY-MM-DD` format.  
+
+**Example**:  
+`!apodtext 2003-02-01`
 
 ***
 
