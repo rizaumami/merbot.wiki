@@ -5,4 +5,5 @@ Command | Description
 `!dogify (your/words/with/slashes)` | Create a doge with the image and words.
 `!doge (your/words/with/slashes)` | Create a doge with the image and words.
 
-_`your/words/with/slashes` must not contain special characters._
+**Example**:  
+`!doge /wow/this/merbot/is/so/kewl/`
