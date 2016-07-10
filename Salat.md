@@ -5,15 +5,17 @@ Command | Description
 --------|-----------------
 `!salat [area]` | Returns todays prayer times for that area
 
-Example:  
+**Example**:  
 `!salat Jakarta`  
 Will return today salat time for Jakarta.
+
+---
 
 Command | Description
 --------|-----------------
 `!salat [method] [area]` | Returns todays prayer times for that area calculated by [method]
 
-Example:  
+**Example**:  
 `!salat 1 Surabaya`  
 Will return today salat time for Surabaya using Egyptian General Authority of Survey method.
 
