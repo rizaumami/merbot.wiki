@@ -12,6 +12,10 @@ Command | Description
 --------|-----------------
 `!bin <command>` | Run a system `command`.
 
+**Example**:  
+- `!bin git pull`
+- `!bin sudo restart merbot`
+
 ***
 
 #### Blocking
@@ -22,6 +26,10 @@ Command | Description
 --------|-----------------
 `!block <user_id>` | Block `user_id`.
 `!unblock <user_id>` | Unblock `user_id`.
+
+**Example**:  
+- `!block 123456789`  
+- `!unblock 987654321`
 
 ***
 
@@ -35,6 +43,10 @@ Command | Description
 --------|-----------------
 `!bot token <bot_api_key>` | Input bot API key.
 
+**Example**:  
+`!bot token 123456:ABC-DEF1234ghIkl-zyx57W2v1u123ew11`
+
+***
 
 #### Join
 
@@ -47,6 +59,9 @@ Command | Description
 --------|-----------------
 `!join` | When type by replying to a message contain `invite link` of a group, will invite the bot into that group.
 `!Join [invite link]` | Invite the bot into a group chat via its `invite link`.
+
+**Example**:  
+`!join https://telegram.me/joinchat/AfB26wGZCneNyiS2qrYBxQ`
 
 ***
 
