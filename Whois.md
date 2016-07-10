@@ -4,4 +4,9 @@ WHOIS (pronounced as the phrase who is) is a query and response protocol that is
 
 Command | Description
 --------|-----------------
-`!whois [url]` | Returns a file containing `whois` information for [`url`].
+`!whois [url]` | Returns whois lookup for `[url]`.
+`!whois [url] txt` | Returns whois lookup for `[url]` and then send as text file.
+`!whois [url] pm` | Returns whois lookup for `[url]` into requester private message.
+`!whois [url] pmtxt` | Returns whois lookup file for `[url]` and then send into requester private message.
+
+`!whois [url] pm` and `!whois [url] pmtxt` only works in group.  
