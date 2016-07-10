@@ -6,3 +6,7 @@ Command | Description
 --------|-----------------
 `!xkcd` | Send random xkcd image and title.
 `!xkcd [id]` | Send an xkcd number [`id`] image and title.
+
+**Example**:  
+- `!xkcd`  
+- `!xkcd 256`
