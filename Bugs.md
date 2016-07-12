@@ -7,5 +7,5 @@ Please delete `data/config.lua` and rerun `./merbot.lua` or edit `data/config.lu
 
 ### Bot not working on supergroup
 
-This is because of `telegram-cli` bug which cannot read message in a supergroup with more than 200 members.  
+This is because of `telegram-cli` bug which cannot read messages in a supergroup with more than 200 members.  
 No workarounds yet.
