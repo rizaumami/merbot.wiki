@@ -4,6 +4,7 @@
 * [Get a bot API](https://github.com/rizaumami/merbot/wiki/Get-a-bot-API)  
 * [Bot installations](https://github.com/rizaumami/merbot/wiki/Bot-installation)  
 * [Keep merbot running](https://github.com/rizaumami/merbot/wiki/Keep-merbot-running)  
+* [Run fully functional bot API](https://github.com/rizaumami/merbot/wiki/Run-fully-functional-bot-API)  
 
 **[Rank system](https://github.com/rizaumami/merbot/wiki/Rank-system)**  
 **[Frequently Asked Questions](https://github.com/rizaumami/merbot/wiki/Frequently-Asked-Questions)**  
