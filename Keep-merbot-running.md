@@ -33,6 +33,8 @@ You can now safely log off from the `merbot` server, `merbot` process will keep 
 
 If you want to have multiple `tmux` sessions running side-by-side, you should name each session using `Ctrl-B` and `$`. You can get a list of the currently running sessions using `tmux list-sessions`.
 
+See: [Learn tmux in Y minutes](https://learnxinyminutes.com/docs/tmux/)
+
 ## Run merbot as a daemon
 
 #### upstart
