@@ -59,11 +59,14 @@ cd $HOME
 git clone https://github.com/rizaumami/merbot.git
 cd merbot
 ./merbot install
-./merbot # Will ask you for phone number & confirmation code.
 ```
-Type `quit` or `safe_quit` inside `telegram-cli` instance to quit, then rerun `merbot`:
+After `tg` compilation has finished, run `merbot`, it will ask you for phone number & confirmation code;  
 ```
-./merbot # Will ask you for bot API key and username.
+./merbot
+```
+Type `quit` or `safe_quit` inside `telegram-cli` instance to quit, then rerun `merbot`, it will then will ask you for [bot API key](https://github.com/rizaumami/merbot/wiki/Get-a-bot-API#get-a-bot-api):
+```
+./merbot
 ```
 [![asciicast](https://asciinema.org/a/40719.png)](https://asciinema.org/a/40719)
 
@@ -72,7 +75,8 @@ To install everything on this page (except new user) in one command on debian-ba
 ```bash
 sudo apt-get update; sudo apt-get upgrade -y --force-yes; sudo apt-get dist-upgrade -y --force-yes; sudo apt-get install libreadline-dev libconfig-dev libssl-dev lua5.2 liblua5.2-dev libevent-dev libjansson* libpython-dev make unzip git redis-server g++ -y --force-yes && git clone https://github.com/rizaumami/merbot.git && cd merbot && ./merbot install && ./merbot
 ```
-After running that command, leave the VPS for a few minutes (depends on the speed of the VPS) to download and compile everything and when you come back you should just have to enter your phone number and bot API key and username.
+After running that command, leave the VPS for a few minutes (depends on the speed of the VPS) to download and compile everything and when you come back you should just have to enter your phone number and confirmation code.  
+Type `quit` or `safe_quit` inside `telegram-cli` instance to quit, then rerun `./merbot`, it will then will ask you for [bot API key](https://github.com/rizaumami/merbot/wiki/Get-a-bot-API#get-a-bot-api).
 
 ## Pre-compiled package
 Starting from `v0.3`, merbot also provide a pre-compiled package so you don't have to compile it manually. Just download the pre-compiled package, extract then start to using it.
@@ -86,7 +90,7 @@ wget https://github.com/rizaumami/merbot/releases/download/v0.4/merbot_0.4_amd64
 `tar xf merbot_0.3_amd64.tar.gz`
 - enter extracted merbot folder;  
 `cd merbot`
-- start merbot;  
-`./merbot # will ask you for phone number & confirmation code`
-- type `quit` or `safe_quit` inside `telegram-cli` instance to quit, then rerun `merbot`:  
-`./merbot # Will ask you for bot API key and username`
+- start merbot, it then will ask you for phone number & confirmation code;  
+`./merbot`
+- type `quit` or `safe_quit` inside `telegram-cli` instance to quit, then rerun `merbot`, it then will ask you for [bot API key](https://github.com/rizaumami/merbot/wiki/Get-a-bot-API#get-a-bot-api):  
+`./merbot`
