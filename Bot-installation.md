@@ -68,7 +68,7 @@ Type `quit` or `safe_quit` inside `telegram-cli` instance to quit, then rerun `m
 ```
 ./merbot
 ```
-[![asciicast](https://asciinema.org/a/40719.png)](https://asciinema.org/a/40719)
+[![asciicast](https://asciinema.org/a/bdhkk6djkdw59sabisx2z1i6v.png)](https://asciinema.org/a/bdhkk6djkdw59sabisx2z1i6v)
 
 #### One command
 To install everything on this page (except new user) in one command on debian-based distros, use: (useful for VPS deployment)
