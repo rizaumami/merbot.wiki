@@ -87,7 +87,7 @@ Starting from `v0.3`, merbot also provide a pre-compiled package so you don't ha
 wget https://github.com/rizaumami/merbot/releases/download/v0.4/merbot_0.4_amd64.tar.gz
 ```
 - extract the pre-compiled package using following command;  
-`tar xf merbot_0.3_amd64.tar.gz`
+`tar xf merbot_0.4_amd64.tar.gz`
 - enter extracted merbot folder;  
 `cd merbot`
 - start merbot, it then will ask you for phone number & confirmation code;  
