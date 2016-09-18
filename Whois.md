@@ -10,3 +10,8 @@ Command | Description
 `!whois [url] pmtxt` | Returns whois lookup file for `[url]` and then send into requester private message.
 
 `!whois [url] pm` and `!whois [url] pmtxt` only works in group.  
+
+***
+
+Whois plugin uses `whois` package which is packaged on most GNU/Linux distros.  
+Here is how to install `whois` on Debian based distros: `sudo apt install whois`
