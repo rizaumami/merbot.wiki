@@ -29,3 +29,9 @@ Available methods are:
 **7** = Fixed Isha  
 
 Further information: [http://praytimes.org/calculation](http://praytimes.org/calculation)
+
+***
+
+Salat plugin need an API key from [Muslim Salat](http://muslimsalat.com).  
+- Get the key from http://muslimsalat.com/panel/signup.php  
+- Add the key by manually editing `data/config.lua` or by issuing `!setapikey muslimsalat [muslimsalat_key]` command.
