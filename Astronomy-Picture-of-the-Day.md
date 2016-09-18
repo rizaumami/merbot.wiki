@@ -16,5 +16,6 @@ Command | Description
 
 ***
 
-_APOD plugin need [NASA API](http://api.nasa.gov) from [NASA](https://en.wikipedia.org/wiki/NASA).  
-Get it from [http://api.nasa.gov](http://api.nasa.gov) then add the key by manually editing `config.lua` or by issuing `!setapi nasa_api [nasa_api_key]` command._
+APOD plugin need [NASA API](http://api.nasa.gov) from [NASA](https://en.wikipedia.org/wiki/NASA).  
+- Get the key from [http://api.nasa.gov](http://api.nasa.gov)  
+- Add the key by manually editing `config.lua` or by issuing `!setapikey nasa_api [nasa_api_key]` command.
