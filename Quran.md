@@ -14,3 +14,9 @@ Command | Description
 - `!quran 123 id`
 - `!quran 12:1`
 - `!quran 12:3 fa`
+
+***
+
+Qur'an plugin need an API key from [Global Qur'an](http://globalquran.com).  
+- Get the key from http://globalquran.com/contribute/signup.php  
+- Add the key by manually editing `data/config.lua` or by issuing `!setapikey globalquran [globalquran_key]` command.
