@@ -38,7 +38,6 @@
 * [stats.lua](https://github.com/rizaumami/merbot/wiki/Stats)  
 * [sudo.lua](https://github.com/rizaumami/merbot/wiki/Sudo)  
 * [time.lua](https://github.com/rizaumami/merbot/wiki/Time)  
-* [torrent.lua](https://github.com/rizaumami/merbot/wiki/Torrent)  
 * [translate.lua](https://github.com/rizaumami/merbot/wiki/Translate)  
 * [urbandictionary.lua](https://github.com/rizaumami/merbot/wiki/Urban-Dictionary)  
 * [webshot.lua](https://github.com/rizaumami/merbot/wiki/Webshot)  
