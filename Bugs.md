@@ -1,11 +1,5 @@
-### Installation successfull but bot will not respond
-
-This is because of `bot/bot.lua` failed to insert our id into `sudo_user` table.  
-Please delete `data/config.lua` and rerun `./merbot.lua` or edit `data/config.lua` manually.
-
----
-
-### Bot not working on supergroup
+### Bot not working on supergroup with more than 200 member
 
 This is because of `telegram-cli` bug which cannot read messages in a supergroup with more than 200 members.  
-No workarounds yet.
+Unfortunately, telegram-cli development has stalled so we cannot expect a fix in the near future.  
+You can try to use `botapi.lua` which will function as a bridge to relay uncatched messages to bot cli accounts.
