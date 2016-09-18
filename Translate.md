@@ -18,5 +18,6 @@ _Set bot language by issuing `!setlang [lang]`. Where `lang` is two letter [ISO 
 
 ***
 
-_Translate plugin need [Yandex Translate API](http://tech.yandex.com/keys/get) from [Yandex](https://en.wikipedia.org/wiki/Yandex).  
-Get it from http://tech.yandex.com/keys/get then add the key by manually editing `config.lua` or by issuing `!setapi yandex [yandex_api_key]` command._
+Translate plugin need [Yandex Translate API](http://tech.yandex.com/keys/get) from [Yandex](https://en.wikipedia.org/wiki/Yandex).  
+- Get the key from http://tech.yandex.com/keys/get  
+- Add the key by manually editing `data/config.lua` or by issuing `!setapikey yandex [yandex_api_key]` command.
