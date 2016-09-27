@@ -4,9 +4,7 @@ A kind of simple but also complicated way so `merbot` could send formatted messa
 
 Before proceed to deploy `merbot`, please keep a bot api key handy. If not yet have it, please register a bot account to [@botfather](https://telegram.me/botfather).
 
-#### Get a bot API 
-
-Steps below partially taken from [telebot](https://github.com/yukuku/telebot).
+#### Register a bot API account
 
 1. Message [@botfather](https://telegram.me/botfather) with the following text: `/newbot`  
    If you don't know how to message by username, click the search field on your Telegram app and type `@botfather`, you should be able to initiate a conversation.  
@@ -34,5 +32,5 @@ If you're using [Telegram Desktop](https://desktop.telegram.org/) or [Telegram W
 
   ![conversation with botfather](https://raw.githubusercontent.com/rizaumami/merbot/gh-pages/img/register-bot-api/5.png)
     
-7. Note down the 'token' mentioned above and **keep this key secret!**.  
+7. Note down the **token** mentioned above and **keep this key secret!**.  
 Everyone with your API key can take full control of your bot. You can always revoke your bot token, but it's not fun.
