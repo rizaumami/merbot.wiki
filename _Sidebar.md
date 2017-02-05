@@ -9,7 +9,7 @@
 **[Rank system](https://github.com/rizaumami/merbot/wiki/Rank-system)**  
 **[Frequently Asked Questions](https://github.com/rizaumami/merbot/wiki/Frequently-Asked-Questions)**  
 **[Bugs](https://github.com/rizaumami/merbot/wiki/Bugs)**  
-**[Plugins:](https://github.com/rizaumami/merbot/wiki/Plugins)**  
+**Plugins:**  
 * [9gag.lua](https://github.com/rizaumami/merbot/wiki/9gag)  
 * [administration.lua](https://github.com/rizaumami/merbot/wiki/Administration)  
 * [apod.lua](https://github.com/rizaumami/merbot/wiki/Astronomy-Picture-of-the-Day)    
